@@ -64,7 +64,7 @@ config = "0.14"
 toml = "1.1"
 
 # Testing
-approx = "0.5"
+approx = "0.7"
 proptest = "1.4"
 criterion = { version = "0.8", features = ["html_reports"] }
 
