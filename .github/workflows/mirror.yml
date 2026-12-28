@@ -12,5 +12,5 @@ permissions:
   contents: read
 jobs:
   mirror:
-    uses: hyperpolymath/standards/.github/workflows/mirror-reusable.yml@84355587cb2a1f86e6882de83514a32db2646e7a
+    uses: metadatastician/standards/.github/workflows/mirror-reusable.yml@fe1656a2e400e3da04e8308e9d8430f3b9b27609
     secrets: inherit
